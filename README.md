@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.35 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.36 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,12 +15,16 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.35 · 22/12/2026
+## Novità della versione 0.4.36 · 22/12/2026
 
-- Guida (README) riscritta con tutte le novità: le lavorazioni rifatte da capo e, lavorazione per lavorazione, le cose in più rispetto a Makera Studio.
-- Registro delle versioni (CHANGELOG.md) con tutte le versioni, dalla più recente alla prima.
-- Immagini del programma rifatte con la versione attuale.
-- Nessuna modifica al calcolo dei percorsi rispetto alla 0.4.34.
+- Libreria frese: ogni fresa del catalogo porta il nome commerciale scritto sulla confezione, con il gambo (1/8″, 4 mm, 6 mm), così si riconosce a colpo d'occhio.
+- Libreria frese, numero personale: a ogni fresa si può dare un proprio numero o sigla per ritrovarla nel proprio parco utensili. È solo un riferimento personale: non cambia il numero T scritto nel file NC.
+- Libreria frese, colonna «Numero personale» nell'elenco e campo nella scheda della fresa e nella finestra di creazione o modifica.
+- Libreria frese, modello 3D: dalla scheda della fresa si apre il modello 3D vero dell'utensile del catalogo, da ruotare e guardare. Mentre arriva compare «Caricamento del modello 3D…»; se manca, il programma lo dice.
+- Regolazioni delle lavorazioni in tre schede: «Regolazioni» con le voci di base, «Cose in più» con le aggiunte facoltative, «Confini e protezioni» con limiti e zone da non toccare. I comandi sono gli stessi di prima, solo ordinati.
+- Scheda «Cose in più»: se la lavorazione non ha aggiunte, la scheda lo scrive invece di restare vuota.
+- Scelta dei contorni dal disegno: il pulsante «Scegli contorni» apre una finestra con il disegno e l'elenco dei contorni chiusi. Passando su una voce il contorno si evidenzia; si spuntano quelli da usare e si conferma. Annullando resta tutto com'era.
+- Testi nuovi nelle cinque lingue: italiano, inglese, tedesco, francese e spagnolo.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
