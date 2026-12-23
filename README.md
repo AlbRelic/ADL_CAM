@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.37 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.38 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,8 +15,10 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.37 · 23/12/2026
+## Novità della versione 0.4.38 · 23/12/2026
 
+- Se il pulsante Aggiorna non fa partire lo scaricamento hai una versione fino alla 0.4.33: scarica ADL_Z1_CAM-setup.exe da questa pagina e installalo sopra, una volta sola; da lì in poi gli aggiornamenti partono dal pulsante.
+- Questa versione contiene tutte le novità della 0.4.37, elencate qui sotto.
 - Smusso 3D rifatto da capo: si scelgono le facce piane del modello e la fresa smussa il bordo esterno o i bordi dei fori, con le stesse voci di Makera Studio; i piani si lavorano dal più alto al più basso.
 - Smusso 3D, cosa in più: le strategie dello Smusso 2D anche sul bordo della faccia (larghezza, attacco ad arco, sovrapposizione, rallentamento negli spigoli, punto d'ingresso, passate di fianco, sovrametallo, ordine, fresa a sfera, punte e strettoie).
 - Smusso 3D, cosa in più: trova da solo gli spigoli, su tutte le facce piane rivolte in alto, bordi esterni e bordi di tasche e fori.
@@ -397,7 +399,7 @@ Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libe
 
 ## A cosa serve
 
-Il controllo aggiornamenti parte all'avvio e ogni 30 minuti. Puoi avviarlo anche con **Cerca aggiornamenti**, accanto a Informazioni. Quando trova una nuova versione, lo stesso pulsante diventa **Aggiorna** e pulsa leggermente finché non aggiorni; al passaggio del mouse mostra le novità. Un clic scarica l'installer dal canale pubblico AlbRelic, installa nella stessa cartella del programma e riavvia il programma. Durante una lavorazione o un trasferimento l’installazione resta bloccata; salva prima gli eventuali progetti CAM modificati. Le versioni precedenti con il solo collegamento alla pagina di download richiedono una prima installazione manuale del nuovo setup.
+Il controllo aggiornamenti parte all'avvio e ogni 30 minuti. Puoi avviarlo anche con **Cerca aggiornamenti**, accanto a Informazioni. Quando trova una nuova versione, lo stesso pulsante diventa **Aggiorna** e pulsa leggermente finché non aggiorni; al passaggio del mouse mostra le novità. Un clic scarica l'installer dal canale pubblico AlbRelic, installa nella stessa cartella del programma e riavvia il programma. Durante una lavorazione o un trasferimento l’installazione resta bloccata; salva prima gli eventuali progetti CAM modificati. Le versioni precedenti con il solo collegamento alla pagina di download richiedono una prima installazione manuale del nuovo setup. Anche le versioni fino alla 0.4.33, se il pulsante **Aggiorna** non fa partire lo scaricamento, vanno aggiornate una volta a mano: scarica `ADL_Z1_CAM-setup.exe` dalla pagina dell'ultima release e installalo sopra; da lì in poi gli aggiornamenti partono dal pulsante.
 
 | Esigenza | Strumenti disponibili |
 |---|---|

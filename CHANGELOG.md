@@ -2,6 +2,58 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.38 · 23/12/2026
+
+- Se il pulsante Aggiorna non fa partire lo scaricamento hai una versione fino alla 0.4.33: scarica ADL_Z1_CAM-setup.exe da questa pagina e installalo sopra, una volta sola; da lì in poi gli aggiornamenti partono dal pulsante.
+- Questa versione contiene tutte le novità della 0.4.37, elencate qui sotto.
+- Smusso 3D rifatto da capo: si scelgono le facce piane del modello e la fresa smussa il bordo esterno o i bordi dei fori, con le stesse voci di Makera Studio; i piani si lavorano dal più alto al più basso.
+- Smusso 3D, cosa in più: le strategie dello Smusso 2D anche sul bordo della faccia (larghezza, attacco ad arco, sovrapposizione, rallentamento negli spigoli, punto d'ingresso, passate di fianco, sovrametallo, ordine, fresa a sfera, punte e strettoie).
+- Smusso 3D, cosa in più: trova da solo gli spigoli, su tutte le facce piane rivolte in alto, bordi esterni e bordi di tasche e fori.
+- Smusso 3D, cosa in più: angolo minimo dello spigolo, per lasciare stare gli spigoli troppo aperti.
+- Smusso 3D, cosa in più: fori tondi esclusi per diametro.
+- Smusso 3D, cosa in più: facce da escludere, scelte sul modello.
+- Smusso 3D, cosa in più: spigoli ripidi saltati sopra una pendenza scelta.
+- Smusso 3D, cosa in più: riconosce gli spigoli già arrotondati.
+- Smusso 3D, cosa in più: smusso già disegnato nel modello, con il fianco della fresa che combacia con la faccia.
+- Smusso 3D, cosa in più: distanza di sicurezza dalle pareti vicine; il tratto troppo vicino non si lavora e il programma lo dice.
+- Smusso 3D, cosa in più: raccordo tondo con fresa a sfera, a passate affiancate.
+- Smusso 3D, cosa in più: spigoli non orizzontali, la fresa segue lo spigolo in altezza.
+- Laser immagine rifatto da capo: scala di grigi, bianco e nero e retinatura, angolo di scansione, uno o due versi, passate, luminosità, contrasto e gamma, come in Makera Studio.
+- Laser immagine, cosa in più: puntini per le foto con i metodi Stucki e Jarvis.
+- Laser immagine, cosa in più: retino da giornale, con punti tondi più grossi dove l'immagine è scura.
+- Laser immagine, cosa in più: mezzitoni con celle per pollice e angolo delle file a scelta.
+- Laser immagine, cosa in più: schizzo, incide solo i bordi netti tra chiaro e scuro.
+- Laser immagine, cosa in più: negativo, scambia chiaro e scuro.
+- Laser immagine, cosa in più: correzione della larghezza del punto, per non allargare i tratti scuri.
+- Laser immagine, cosa in più: angolo in più a ogni passata; con 90 gradi le passate si incrociano.
+- Laser immagine, cosa in più: immagine già pronta, una riga per ogni riga di punti, senza ricalcolo.
+- Laser immagine, cosa in più: potenza minima nella scala di grigi; il bianco resta spento.
+- Laser immagine, cosa in più: parete inclinata in bianco e nero, con la potenza che sale vicino al disegno.
+- Laser immagine, cosa in più: formula del grigio a scelta (media, pesata, ottica, pesi propri).
+- Laser immagine, cosa in più: ridimensionamento morbido dell'immagine.
+- Laser immagine, cosa in più: regolazioni salvate con un nome, da richiamare.
+- Laser immagine, cosa in più: prova dell'intervallo, quadratini con righe sempre più fitte per trovare la distanza giusta.
+- PCB rifatto da capo: nella finestra «Genera sequenza PCB» la nuova «Strategia della faccia» crea in un colpo i percorsi nell'ordine di Makera Studio: rame, serigrafia, maschera, fori e bordo. Ogni processo si accende e si spegne e ha il suo disegno.
+- PCB, rame: tolto tutto con una fresa e, se si vuole, rifinito con una seconda più stretta; il programma propone le frese adatte alle schede.
+- PCB, serigrafia: incisa col laser sulle linee del file, con potenza, velocità, passate e riempimento.
+- PCB, maschera: tolta dalle piazzole con l'utensile apposito.
+- PCB, fori: un gruppo per ogni diametro; se la fresa è più piccola del foro lo allarga girando, se è uguale fora.
+- PCB, bordo: taglio a tutto spessore con ponticelli che tengono la scheda.
+- PCB: si leggono anche i file della maschera (.gts, .gbs) e della serigrafia (.gto, .gbo), sopra e sotto.
+- PCB, cosa in più: isolamento a passate, la fresa gira solo intorno alle piste, da 1 a 10 volte, con la sovrapposizione scelta.
+- PCB, cosa in più: isolamento con una linea sola (Voronoi), a metà strada tra un rame e l'altro; è il modo più veloce.
+- PCB, cosa in più: rame tolto solo in una zona, dentro i disegni chiusi selezionati.
+- PCB, cosa in più: una sola fresa per tutti i fori, senza cambi utensile.
+- PCB, cosa in più: ponticelli del bordo scelti (quanti, larghezza, altezza e posizione lungo il bordo).
+- PCB, cosa in più: margine del taglio dal bordo, per lasciare la scheda un po' più grande.
+- PCB, cosa in più: pannello di più copie della stessa scheda, in colonne e righe, in un solo lavoro.
+- PCB, cosa in più: terza fresa per il rame, lavora solo dove la seconda non è entrata.
+- PCB, cosa in più: toglie scritte e piste che non toccano nessuna piazzola.
+- PCB, cosa in più: fori ricavati dalle piazzole quando manca il file dei fori.
+- Tutte le cose in più partono spente: spente, il file NC è quello di prima. Ognuna ha il suo interruttore, il suo disegno e la spiegazione.
+- Messaggi di errore chiari e tradotti per ogni valore sbagliato o richiesta impossibile delle nuove lavorazioni.
+- Testi nuovi nelle cinque lingue: italiano, inglese, tedesco, francese e spagnolo.
+
 ## Versione 0.4.37 · 23/12/2026
 
 - Smusso 3D rifatto da capo: si scelgono le facce piane del modello e la fresa smussa il bordo esterno o i bordi dei fori, con le stesse voci di Makera Studio; i piani si lavorano dal più alto al più basso.
