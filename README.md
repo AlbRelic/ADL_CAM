@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.36 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.37 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,15 +15,54 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.36 · 22/12/2026
+## Novità della versione 0.4.37 · 23/12/2026
 
-- Libreria frese: ogni fresa del catalogo porta il nome commerciale scritto sulla confezione, con il gambo (1/8″, 4 mm, 6 mm), così si riconosce a colpo d'occhio.
-- Libreria frese, numero personale: a ogni fresa si può dare un proprio numero o sigla per ritrovarla nel proprio parco utensili. È solo un riferimento personale: non cambia il numero T scritto nel file NC.
-- Libreria frese, colonna «Numero personale» nell'elenco e campo nella scheda della fresa e nella finestra di creazione o modifica.
-- Libreria frese, modello 3D: dalla scheda della fresa si apre il modello 3D vero dell'utensile del catalogo, da ruotare e guardare. Mentre arriva compare «Caricamento del modello 3D…»; se manca, il programma lo dice.
-- Regolazioni delle lavorazioni in tre schede: «Regolazioni» con le voci di base, «Cose in più» con le aggiunte facoltative, «Confini e protezioni» con limiti e zone da non toccare. I comandi sono gli stessi di prima, solo ordinati.
-- Scheda «Cose in più»: se la lavorazione non ha aggiunte, la scheda lo scrive invece di restare vuota.
-- Scelta dei contorni dal disegno: il pulsante «Scegli contorni» apre una finestra con il disegno e l'elenco dei contorni chiusi. Passando su una voce il contorno si evidenzia; si spuntano quelli da usare e si conferma. Annullando resta tutto com'era.
+- Smusso 3D rifatto da capo: si scelgono le facce piane del modello e la fresa smussa il bordo esterno o i bordi dei fori, con le stesse voci di Makera Studio; i piani si lavorano dal più alto al più basso.
+- Smusso 3D, cosa in più: le strategie dello Smusso 2D anche sul bordo della faccia (larghezza, attacco ad arco, sovrapposizione, rallentamento negli spigoli, punto d'ingresso, passate di fianco, sovrametallo, ordine, fresa a sfera, punte e strettoie).
+- Smusso 3D, cosa in più: trova da solo gli spigoli, su tutte le facce piane rivolte in alto, bordi esterni e bordi di tasche e fori.
+- Smusso 3D, cosa in più: angolo minimo dello spigolo, per lasciare stare gli spigoli troppo aperti.
+- Smusso 3D, cosa in più: fori tondi esclusi per diametro.
+- Smusso 3D, cosa in più: facce da escludere, scelte sul modello.
+- Smusso 3D, cosa in più: spigoli ripidi saltati sopra una pendenza scelta.
+- Smusso 3D, cosa in più: riconosce gli spigoli già arrotondati.
+- Smusso 3D, cosa in più: smusso già disegnato nel modello, con il fianco della fresa che combacia con la faccia.
+- Smusso 3D, cosa in più: distanza di sicurezza dalle pareti vicine; il tratto troppo vicino non si lavora e il programma lo dice.
+- Smusso 3D, cosa in più: raccordo tondo con fresa a sfera, a passate affiancate.
+- Smusso 3D, cosa in più: spigoli non orizzontali, la fresa segue lo spigolo in altezza.
+- Laser immagine rifatto da capo: scala di grigi, bianco e nero e retinatura, angolo di scansione, uno o due versi, passate, luminosità, contrasto e gamma, come in Makera Studio.
+- Laser immagine, cosa in più: puntini per le foto con i metodi Stucki e Jarvis.
+- Laser immagine, cosa in più: retino da giornale, con punti tondi più grossi dove l'immagine è scura.
+- Laser immagine, cosa in più: mezzitoni con celle per pollice e angolo delle file a scelta.
+- Laser immagine, cosa in più: schizzo, incide solo i bordi netti tra chiaro e scuro.
+- Laser immagine, cosa in più: negativo, scambia chiaro e scuro.
+- Laser immagine, cosa in più: correzione della larghezza del punto, per non allargare i tratti scuri.
+- Laser immagine, cosa in più: angolo in più a ogni passata; con 90 gradi le passate si incrociano.
+- Laser immagine, cosa in più: immagine già pronta, una riga per ogni riga di punti, senza ricalcolo.
+- Laser immagine, cosa in più: potenza minima nella scala di grigi; il bianco resta spento.
+- Laser immagine, cosa in più: parete inclinata in bianco e nero, con la potenza che sale vicino al disegno.
+- Laser immagine, cosa in più: formula del grigio a scelta (media, pesata, ottica, pesi propri).
+- Laser immagine, cosa in più: ridimensionamento morbido dell'immagine.
+- Laser immagine, cosa in più: regolazioni salvate con un nome, da richiamare.
+- Laser immagine, cosa in più: prova dell'intervallo, quadratini con righe sempre più fitte per trovare la distanza giusta.
+- PCB rifatto da capo: nella finestra «Genera sequenza PCB» la nuova «Strategia della faccia» crea in un colpo i percorsi nell'ordine di Makera Studio: rame, serigrafia, maschera, fori e bordo. Ogni processo si accende e si spegne e ha il suo disegno.
+- PCB, rame: tolto tutto con una fresa e, se si vuole, rifinito con una seconda più stretta; il programma propone le frese adatte alle schede.
+- PCB, serigrafia: incisa col laser sulle linee del file, con potenza, velocità, passate e riempimento.
+- PCB, maschera: tolta dalle piazzole con l'utensile apposito.
+- PCB, fori: un gruppo per ogni diametro; se la fresa è più piccola del foro lo allarga girando, se è uguale fora.
+- PCB, bordo: taglio a tutto spessore con ponticelli che tengono la scheda.
+- PCB: si leggono anche i file della maschera (.gts, .gbs) e della serigrafia (.gto, .gbo), sopra e sotto.
+- PCB, cosa in più: isolamento a passate, la fresa gira solo intorno alle piste, da 1 a 10 volte, con la sovrapposizione scelta.
+- PCB, cosa in più: isolamento con una linea sola (Voronoi), a metà strada tra un rame e l'altro; è il modo più veloce.
+- PCB, cosa in più: rame tolto solo in una zona, dentro i disegni chiusi selezionati.
+- PCB, cosa in più: una sola fresa per tutti i fori, senza cambi utensile.
+- PCB, cosa in più: ponticelli del bordo scelti (quanti, larghezza, altezza e posizione lungo il bordo).
+- PCB, cosa in più: margine del taglio dal bordo, per lasciare la scheda un po' più grande.
+- PCB, cosa in più: pannello di più copie della stessa scheda, in colonne e righe, in un solo lavoro.
+- PCB, cosa in più: terza fresa per il rame, lavora solo dove la seconda non è entrata.
+- PCB, cosa in più: toglie scritte e piste che non toccano nessuna piazzola.
+- PCB, cosa in più: fori ricavati dalle piazzole quando manca il file dei fori.
+- Tutte le cose in più partono spente: spente, il file NC è quello di prima. Ognuna ha il suo interruttore, il suo disegno e la spiegazione.
+- Messaggi di errore chiari e tradotti per ogni valore sbagliato o richiesta impossibile delle nuove lavorazioni.
 - Testi nuovi nelle cinque lingue: italiano, inglese, tedesco, francese e spagnolo.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
@@ -55,7 +94,10 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 | Foratura 3D | sì | 8 |
 | Filetto 3D | sì | 14 |
 | Laser vettore | sì | 14 |
-| **Totale** | **14 lavorazioni** | **191** |
+| Smusso 3D | sì | 11 |
+| Laser immagine | sì | 14 |
+| PCB | sì | 10 |
+| **Totale** | **17 lavorazioni** | **226** |
 
 ### Contorno 2D
 
@@ -290,6 +332,50 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - Griglia estesa
 - Potenza sfumata ai bordi
 
+### Smusso 3D
+
+- Strategie dello Smusso 2D sul bordo della faccia
+- Trova da solo gli spigoli
+- Angolo minimo dello spigolo
+- Fori tondi esclusi per diametro
+- Facce da escludere
+- Spigoli ripidi saltati
+- Spigoli già arrotondati
+- Smusso già disegnato nel modello
+- Distanza di sicurezza dalle pareti
+- Raccordo tondo con fresa a sfera
+- Spigoli non orizzontali
+
+### Laser immagine
+
+- Puntini per le foto: Stucki e Jarvis
+- Retino da giornale
+- Mezzitoni con celle per pollice e angolo
+- Schizzo: solo i bordi netti
+- Negativo
+- Correzione della larghezza del punto
+- Angolo in più a ogni passata
+- Immagine già pronta, senza ricalcolo
+- Potenza minima nella scala di grigi
+- Parete inclinata in bianco e nero
+- Formula del grigio
+- Ridimensionamento morbido
+- Regolazioni salvate con un nome
+- Prova dell'intervallo tra le righe
+
+### PCB
+
+- Isolamento a passate
+- Isolamento con una linea sola (Voronoi)
+- Rame tolto solo in una zona
+- Una sola fresa per tutti i fori
+- Ponticelli del bordo scelti
+- Margine del taglio dal bordo
+- Pannello di più copie
+- Terza fresa per il rame
+- Scritte e piste senza piazzola tolte
+- Fori ricavati dalle piazzole
+
 ## Strumenti del CAM oltre alle lavorazioni
 
 - **Lettura dei progetti Makera Studio** (MKS e MKC, anche storici): grezzo, modelli, facce scelte, frese e lavorazioni riconosciute; i dati originali restano conservati.
@@ -306,7 +392,7 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), quattro stili (Petrolio, Chiaro, Scuro, Schiarito), guida integrata.
 - **Aggiornamenti**: controllo automatico ogni 30 minuti, novità della versione, scaricamento con avanzamento, installazione e riavvio dal programma.
 
-Ancora con il motore precedente, in attesa della riscrittura: Smusso 3D, Laser immagine, PCB e le lavorazioni libere a 3 e 4 assi.
+Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libero e le lavorazioni libere a 3 e 4 assi.
 <!-- inpiu:fine -->
 
 ## A cosa serve
