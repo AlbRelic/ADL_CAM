@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.41 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.42 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,17 +15,52 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.41 · 24/12/2026
+## Novità della versione 0.4.42 · 24/12/2026
 
-- Macro del CAM: nuovo pulsante «Macro» nella barra in alto, coi lavori pronti. Scegli un lavoro: il programma aggiunge le lavorazioni, sceglie da solo le forme giuste e calcola. Poi ogni lavorazione si apre e si regola come le altre.
-- Spiana il pezzo: toglie un velo da tutta la faccia di sopra.
-- Taglia fuori il pezzo: taglia lungo il bordo più grande (o le forme scelte) per tutto lo spessore, lasciando i ponticelli che tengono fermo il pezzo.
-- Fora tutti i cerchi: trova i cerchi del disegno (o quelli scelti) e li fora; con un modello 3D fora i suoi fori.
-- Smussa tutti i bordi: passa la fresa a punta su tutti i bordi chiusi.
-- Sgrossa e finisci: su un modello 3D aggiunge la sgrossatura e la finitura.
-- Salva come macro: ricorda le lavorazioni della lista, con le loro regolazioni, per rifarle su un altro disegno.
-- Guida a pulsanti accesi: in alto nella colonna di destra una striscia dice a che passo sei (da 1 a 6) e che cosa fare; il pulsante da premere è acceso in verde, anche nella barra laterale e dentro gli strumenti. All'inizio chiede da che cosa parti: un file, una forma o un testo. Si spegne con una spunta.
-- Assistente AI nel CAM: nelle impostazioni c'è «Configurazione AI», dove metti la tua chiave. Nel CAM una casella dove scrivi o detti col microfono quello che vuoi fare; l'assistente prepara le lavorazioni e tu le controlli. Non manda mai niente alla macchina.
+- Guida a pulsanti accesi, dalla foto alla simulazione: il programma accende ogni volta il pulsante da premere (misure del pezzo, file, «Modelli e rilievi», «Rilievo da immagine», anteprima, «Crea rilievo», prima fresa, seconda fresa, «Calcola», simulazione).
+- «Passo passo» in cima a ogni finestra delle regolazioni: cinque righe col disegno che dicono cosa fare per quella lavorazione, per tutte e venti le lavorazioni, anche l'incisione a V.
+- Con una foto il programma non crea più una lavorazione vuota: apre «Rilievo da immagine».
+- «Annulla» nella finestra delle regolazioni toglie la lavorazione appena aggiunta, se è ancora vuota.
+- Dopo la sgrossatura la finitura del rilievo nasce già con la fresa tonda.
+- Progetti di Makera Studio a due facce: si aprono sulla faccia che ha le lavorazioni, e la finitura 3D con profondità 0 resta accesa e lavora fino al fondo del modello.
+- Simulazione: inquadratura sul pezzo, velocità scelta da sola in base alla durata del lavoro, niente ombra sul pezzo.
+- Assistente AI: dice a che passo sei e cosa premere, spiega ogni lavorazione, apre «Rilievo da immagine», rifiuta giri, avanzamenti, passate e profondità fuori misura. Non manda niente alla macchina.
+- Assistente AI: nella finestra della chiave c'è il pulsante che apre il sito dove si prende.
+- Schede: taglio della scheda con una fila di fori al posto della fresa, con distanza tra i fori, distanza dal bordo e punta a scelta.
+- Schede a due lati: scelta di come ritrovare la posizione girando la scheda. Spine nei fori, staffa ad angolo con la misura vera del grezzo, oppure secondo zero nell'angolo opposto.
+- Schede: bordo calcolato da solo, a rettangolo o seguendo la forma, quando manca il file del bordo.
+- Schede: asole e ritagli interni del file del bordo tagliati dalla parte giusta.
+- Schede: asole fatte con una fila di fori che si sovrappongono.
+- Schede: ponticelli a forellini, da spezzare a mano.
+- Schede: terzo foro a chiave, così la scheda girata entra in un verso solo.
+- Schede: marcatori d'angolo incisi fuori dalla scheda, col puntino al centro e il giro di controllo a mandrino fermo.
+- Schede: segni di riferimento sul rame (tondi, croci o scacchi) con la loro apertura nella maschera.
+- Schede: linea di mezzo per le piste sottili, al posto dell'isolamento sui due lati.
+- Schede: i tratti in comune tra due giri di isolamento si fresano una volta sola.
+- Schede: taglio in più dove due piazzole sono troppo vicine perché la fresa ci passi.
+- Schede: file dei fori con le ripetizioni, letti per intero.
+- Codici da incidere, sotto «Testo»: QR, Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, UPC-E, ITF, Codabar e Telepen, per il laser, l'incisione o il rame di una scheda.
+- Copie con dati che cambiano, sotto «Testo»: numeri di serie, date e righe di un elenco messi su ogni copia, in una scritta o in un codice. Servono anche per le targhette da un elenco.
+- Ponticelli da una linea: una linea disegnata sopra i tagli mette un ponticello in ogni punto dove li incrocia.
+- Griglia di prova del laser più completa: anche intervallo e numero di passate, con i valori incisi accanto.
+- Cerchio da tre punti: tocchi tre punti sul bordo e il programma trova il centro.
+- Materiale MDF nella libreria, con la sua immagine.
+- Laser: pausa all'inizio e alla fine del taglio, per forare il materiale.
+- Fori: sosta sul fondo del foro.
+- Fori: solo puntatura, per segnare il centro senza forare.
+- Fori: puntatura prima della punta.
+- Fori: profondità corretta per la punta a cono.
+- Fori: diametri portati alle punte che hai, e più file di fori nello stesso lavoro con le punte uguali unite.
+- Schede: spessore del biadesivo, così la profondità torna giusta.
+- Schede: isolamento solo fuori o solo dentro.
+- Schede: distanza dal rame dove la pulizia si ferma.
+- Schede: larghezza vera del taglio della punta a V, calcolata da punta, angolo e profondità.
+- Schede: ripasso del punto di chiusura, così non resta un baffo.
+- Schede: passate in più solo sulle piazzole.
+- Schede: tutti i file riconosciuti dal nome, anche maschera, serigrafia e i nomi di Eagle.
+- Aria compressa accesa o spenta per ogni lavorazione.
+- Asola a misura: da una linea o da due punti, con la larghezza voluta.
+- Tutte le funzioni nuove partono spente: spente, il lavoro resta quello di prima.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -338,8 +373,47 @@ che mostra dove passa la fresa e una spiegazione nelle cinque lingue; i pulsanti
 - Scritte e piste senza piazzola tolte
 - Fori ricavati dalle piazzole
 
+### Altre cose in più per le schede
+
+- Taglio della scheda con una fila di fori al posto della fresa: distanza tra i fori, distanza dal bordo e punta a scelta
+- Riferimento per girare la scheda a due lati: spine nei fori, staffa ad angolo con la misura vera del grezzo, oppure secondo zero nell'angolo opposto
+- Bordo calcolato da solo, a rettangolo o seguendo la forma, quando manca il file del bordo
+- Asole e ritagli interni del file del bordo tagliati dalla parte giusta
+- Asole fatte con una fila di fori che si sovrappongono
+- Ponticelli a forellini, da spezzare a mano
+- Terzo foro a chiave: la scheda girata entra in un verso solo
+- Marcatori d'angolo incisi fuori dalla scheda, col giro di controllo a mandrino fermo
+- Segni di riferimento sul rame (tondi, croci o scacchi) con la loro apertura nella maschera
+- Linea di mezzo per le piste sottili, al posto dell'isolamento sui due lati
+- Tratti in comune tra due giri di isolamento fresati una volta sola
+- Taglio in più dove due piazzole sono troppo vicine perché la fresa ci passi
+- File dei fori con le ripetizioni, letti per intero
+- Spessore del biadesivo nel conto della profondità
+- Isolamento solo fuori o solo dentro
+- Distanza dal rame dove la pulizia si ferma
+- Larghezza vera del taglio della punta a V, da punta, angolo e profondità
+- Ripasso del punto di chiusura
+- Passate in più solo sulle piazzole
+- File riconosciuti dal nome, anche maschera, serigrafia e i nomi di Eagle
+
+### Altre cose in più per fori, laser e tagli
+
+- Fori: sosta sul fondo, solo puntatura, puntatura prima della punta, profondità corretta per la punta a cono
+- Fori: diametri portati alle punte che hai, più file di fori nello stesso lavoro con le punte uguali unite
+- Laser: pausa all'inizio e alla fine del taglio, per forare il materiale
+- Laser: griglia di prova con potenza, velocità, intervallo e numero di passate, coi valori incisi accanto
+- Aria compressa accesa o spenta per ogni lavorazione
+- Asola a misura, da una linea o da due punti
+- Ponticelli da una linea: un ponticello in ogni punto dove la linea incrocia un taglio
+
 ## Strumenti del CAM oltre alle lavorazioni
 
+- **Guida a pulsanti accesi**: una striscia dice a che passo sei e il pulsante da premere è acceso, dal file (anche una foto) alla simulazione.
+- **«Passo passo»** in cima a ogni finestra delle regolazioni: cinque righe col disegno che dicono cosa fare per quella lavorazione.
+- **Macro del CAM**: lavori pronti (spiana il pezzo, taglia fuori il pezzo, fora tutti i cerchi, smussa tutti i bordi, sgrossa e finisci) e «Salva come macro».
+- **Assistente AI**: scrivi o detti quello che vuoi fare; prepara le lavorazioni, spiega i passi e rifiuta i valori fuori misura. Non manda niente alla macchina.
+- **Codici da incidere**: QR, Data Matrix, Aztec, PDF417 e codici a barre, per il laser, l'incisione o il rame di una scheda.
+- **Copie con dati che cambiano**: numeri di serie, date e righe di un elenco su ogni copia, in una scritta o in un codice.
 - **Lettura dei progetti Makera Studio** (MKS e MKC, anche storici): grezzo, modelli, facce scelte, frese e lavorazioni riconosciute; i dati originali restano conservati.
 - **Cicli automatici**: si scelgono le geometrie, si fanno gruppi ed esclusioni, si trascinano le ricette e si vede l'anteprima NC separata.
 - **Libreria utensili**: «Le mie frese» distinta dal catalogo completo, modelli 3D ruotabili delle famiglie di frese, scheda tecnica, immagini di 31 frese del catalogo, parametri di taglio per materiale, trasferimento in JSON.

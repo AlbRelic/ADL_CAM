@@ -2,6 +2,53 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.42 · 24/12/2026
+
+- Guida a pulsanti accesi, dalla foto alla simulazione: il programma accende ogni volta il pulsante da premere (misure del pezzo, file, «Modelli e rilievi», «Rilievo da immagine», anteprima, «Crea rilievo», prima fresa, seconda fresa, «Calcola», simulazione).
+- «Passo passo» in cima a ogni finestra delle regolazioni: cinque righe col disegno che dicono cosa fare per quella lavorazione, per tutte e venti le lavorazioni, anche l'incisione a V.
+- Con una foto il programma non crea più una lavorazione vuota: apre «Rilievo da immagine».
+- «Annulla» nella finestra delle regolazioni toglie la lavorazione appena aggiunta, se è ancora vuota.
+- Dopo la sgrossatura la finitura del rilievo nasce già con la fresa tonda.
+- Progetti di Makera Studio a due facce: si aprono sulla faccia che ha le lavorazioni, e la finitura 3D con profondità 0 resta accesa e lavora fino al fondo del modello.
+- Simulazione: inquadratura sul pezzo, velocità scelta da sola in base alla durata del lavoro, niente ombra sul pezzo.
+- Assistente AI: dice a che passo sei e cosa premere, spiega ogni lavorazione, apre «Rilievo da immagine», rifiuta giri, avanzamenti, passate e profondità fuori misura. Non manda niente alla macchina.
+- Assistente AI: nella finestra della chiave c'è il pulsante che apre il sito dove si prende.
+- Schede: taglio della scheda con una fila di fori al posto della fresa, con distanza tra i fori, distanza dal bordo e punta a scelta.
+- Schede a due lati: scelta di come ritrovare la posizione girando la scheda. Spine nei fori, staffa ad angolo con la misura vera del grezzo, oppure secondo zero nell'angolo opposto.
+- Schede: bordo calcolato da solo, a rettangolo o seguendo la forma, quando manca il file del bordo.
+- Schede: asole e ritagli interni del file del bordo tagliati dalla parte giusta.
+- Schede: asole fatte con una fila di fori che si sovrappongono.
+- Schede: ponticelli a forellini, da spezzare a mano.
+- Schede: terzo foro a chiave, così la scheda girata entra in un verso solo.
+- Schede: marcatori d'angolo incisi fuori dalla scheda, col puntino al centro e il giro di controllo a mandrino fermo.
+- Schede: segni di riferimento sul rame (tondi, croci o scacchi) con la loro apertura nella maschera.
+- Schede: linea di mezzo per le piste sottili, al posto dell'isolamento sui due lati.
+- Schede: i tratti in comune tra due giri di isolamento si fresano una volta sola.
+- Schede: taglio in più dove due piazzole sono troppo vicine perché la fresa ci passi.
+- Schede: file dei fori con le ripetizioni, letti per intero.
+- Codici da incidere, sotto «Testo»: QR, Data Matrix, Aztec, PDF417, Code 128, Code 39, Code 93, EAN-13, EAN-8, UPC-A, UPC-E, ITF, Codabar e Telepen, per il laser, l'incisione o il rame di una scheda.
+- Copie con dati che cambiano, sotto «Testo»: numeri di serie, date e righe di un elenco messi su ogni copia, in una scritta o in un codice. Servono anche per le targhette da un elenco.
+- Ponticelli da una linea: una linea disegnata sopra i tagli mette un ponticello in ogni punto dove li incrocia.
+- Griglia di prova del laser più completa: anche intervallo e numero di passate, con i valori incisi accanto.
+- Cerchio da tre punti: tocchi tre punti sul bordo e il programma trova il centro.
+- Materiale MDF nella libreria, con la sua immagine.
+- Laser: pausa all'inizio e alla fine del taglio, per forare il materiale.
+- Fori: sosta sul fondo del foro.
+- Fori: solo puntatura, per segnare il centro senza forare.
+- Fori: puntatura prima della punta.
+- Fori: profondità corretta per la punta a cono.
+- Fori: diametri portati alle punte che hai, e più file di fori nello stesso lavoro con le punte uguali unite.
+- Schede: spessore del biadesivo, così la profondità torna giusta.
+- Schede: isolamento solo fuori o solo dentro.
+- Schede: distanza dal rame dove la pulizia si ferma.
+- Schede: larghezza vera del taglio della punta a V, calcolata da punta, angolo e profondità.
+- Schede: ripasso del punto di chiusura, così non resta un baffo.
+- Schede: passate in più solo sulle piazzole.
+- Schede: tutti i file riconosciuti dal nome, anche maschera, serigrafia e i nomi di Eagle.
+- Aria compressa accesa o spenta per ogni lavorazione.
+- Asola a misura: da una linea o da due punti, con la larghezza voluta.
+- Tutte le funzioni nuove partono spente: spente, il lavoro resta quello di prima.
+
 ## Versione 0.4.41 · 24/12/2026
 
 - Macro del CAM: nuovo pulsante «Macro» nella barra in alto, coi lavori pronti. Scegli un lavoro: il programma aggiunge le lavorazioni, sceglie da solo le forme giuste e calcola. Poi ogni lavorazione si apre e si regola come le altre.
