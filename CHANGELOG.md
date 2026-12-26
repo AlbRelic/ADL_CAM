@@ -2,6 +2,28 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.45 · 26/12/2026
+
+- Progetti recenti: all'avvio, nella finestra della scelta del lavoro, ci sono gli ultimi 10 progetti aperti o salvati; un clic li riapre. Un progetto che non c'è più viene tolto dall'elenco.
+- Salvataggio automatico: ogni 2 minuti il lavoro non salvato viene copiato a parte. Se il programma si chiude senza salvare, alla riapertura chiede se riprenderlo o scartare la copia.
+- Notifiche: la campanella in alto conta gli avvisi non letti e apre l'elenco degli avvisi di questa sessione, con «Mostra tutte» e «Svuota l'elenco».
+- Livelli del disegno: nell'elenco «Oggetti» gli oggetti sono raggruppati per livello. Dalla riga del livello si cambiano nome (doppio clic), colore nella vista e visibilità di tutto il livello.
+- «Sposta nel livello…» porta gli oggetti scelti in un livello esistente o in uno nuovo.
+- Centra su un altro oggetto: nel comando Sposta si scelgono gli oggetti da spostare, si preme «Centra su un altro oggetto» e poi si sceglie, nella vista o nell'elenco, l'oggetto su cui centrarli.
+- Misure in cm e m: nei campi in millimetri si può scrivere 2cm (20 mm) o 0,5m (500 mm), anche dentro le espressioni come 1m-20cm.
+- PCB da pacchetto ZIP: nella finestra PCB si può scegliere lo ZIP coi file Gerber ed Excellon; tutti i livelli si aprono insieme coi ruoli riconosciuti dal nome. Si leggono anche le cartelle dentro lo ZIP e i fori salvati come .txt.
+- Libreria in una cartella condivisa: nella finestra delle frese, «Cartella condivisa…» sceglie una cartella di OneDrive, Google Drive o Dropbox; frese, materiali e «Le mie frese» si salvano lì e sugli altri computer si sceglie la stessa cartella.
+- Se due computer cambiano la libreria condivisa insieme, il programma non sovrascrive niente: chiede se tenere quella di questo computer o quella dell'altro.
+- Se nella cartella scelta c'è già una libreria di un altro computer si usa quella, e la libreria di prima di questo computer viene messa da parte. «Solo su questo computer» torna alla libreria locale.
+
+## Versione 0.4.44 · 26/12/2026
+
+- Progetti pronti: la finestra ha tre colonne, a sinistra i progetti, al centro le misure e il grezzo, a destra «Come viene» con l'anteprima. Il grezzo viene proposto dal progetto scelto e l'anteprima si aggiorna da sola a ogni modifica.
+- Progetti pronti: sotto ogni misura ci sono il valore minimo e massimo ammesso; una misura sbagliata viene spiegata con parole chiare.
+- Progetti pronti: la guida «Passo passo» della finestra è stata riscritta, nelle cinque lingue.
+- Assistente AI: ogni risposta sta in un riquadro solo, senza riquadri uno dentro l'altro, con una barretta rossa di lato; le parole in grassetto si vedono in grassetto, senza asterischi.
+- Assistente AI: a pannello chiuso la riga dove si scrive è più grande e leggibile.
+
 ## Versione 0.4.43 · 25/12/2026
 
 - Allineare usando due fori: si clicca un foro sul disegno da spostare e il foro dove deve andare. Con una seconda coppia il disegno viene anche ruotato.
