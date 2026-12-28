@@ -2,6 +2,12 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.51 · 29/12/2026
+
+- Assistente AI: la riga «Stato delle chiavi» scrive accanto a ogni servizio se la chiave è salvata o manca.
+- Chiave AI in comune: se ADL CAM o MillDeck non hanno ancora una chiave salvata, usano quella già salvata nell'altro programma sullo stesso computer. Appena si salva o si toglie una chiave in un programma, quel programma tiene la sua.
+- Modello 3D: la foto mandata a Tripo o Rodin usa ogni volta un file temporaneo diverso, così due richieste insieme non si disturbano.
+
 ## Versione 0.4.50 · 28/12/2026
 
 - Libreria dei materiali: la colonna del grezzo è più compatta (immagine più bassa, misure su due colonne). Con Parallelepipedo, Tondo e Lastra la finestra resta uguale, senza barra di scorrimento e senza salti quando si cambia forma.
