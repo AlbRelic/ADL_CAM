@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.47 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.48 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,9 +15,14 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.47 · 27/12/2026
+## Novità della versione 0.4.48 · 28/12/2026
 
-- Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.
+- Nuovo menu «Aggiunte» nella barra degli strumenti: raccoglie strumenti in più che preparano disegni, modelli o immagini. Ogni aggiunta si accende o si spegne in Impostazioni del programma (⚙) › Aggiunte.
+- Aggiunta «Ingranaggi»: disegna una ruota dentata a evolvente, o una coppia già ingranata, da modulo, numero di denti, angolo di pressione, gioco e foro. Mostra diametro primitivo, esterno e di fondo, interasse e rapporto, e avvisa se i denti sono sottotagliati o se il vano è più stretto della fresa.
+- Aggiunta «Puzzle»: disegna un puzzle con il numero di tessere e la forma degli incastri scelti, col bordo esterno. Dice la fresa più grossa che passa nel collo degli incastri; «Cambia disegno» crea una variante nuova.
+- Aggiunta «Immagine da frase»: scrivi cosa vuoi e ChatGPT o Grok disegnano l'immagine, con la chiave già salvata nell'assistente AI. Stili: linee per vettorizzare, sagoma piena, rilievo in grigi o libero. L'immagine si apre nel progetto come una foto, pronta per Vettorizza, Rilievo da immagine o Laser immagine. Il servizio si chiama solo col pulsante «Disegna» e fa pagare ogni immagine.
+- Aggiunta «Modello 3D da frase o da foto»: il servizio Meshy crea un modello 3D da una frase o da un'immagine del progetto e il file STL si apre come un modello, pronto per le lavorazioni 3D. Serve una chiave di Meshy con piano a pagamento, salvata cifrata sul computer; parte spenta e si accende in Impostazioni › Aggiunte.
+- Le aggiunte non creano file NC e non mandano niente alla macchina: i disegni e i modelli si lavorano con le lavorazioni di sempre.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -397,6 +402,7 @@ Nel totale non sono contate le altre cose in più per le schede e quelle per for
 - **Libreria in una cartella condivisa** (OneDrive, Google Drive, Dropbox): frese, materiali e «Le mie frese» uguali su più computer; se due computer la cambiano insieme il programma lo dice e chiede quale tenere.
 - **Profilo Makera Z1 / Z1 Pro** con i limiti dichiarati dalla macchina; i limiti manuali più restrittivi restano.
 - **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), sei stili di colore (Petrolio, Chiaro, Scuro, Schiarito, Artico, Mocha), guida integrata.
+- **Menu «Aggiunte»**: Ingranaggi (ruote dentate a evolvente, anche in coppia), Puzzle (tessere con incastri e bordo), Immagine da frase (ChatGPT o Grok disegnano l'immagine da una frase) e Modello 3D da frase o da foto (servizio Meshy, a pagamento, parte spento). Ogni aggiunta si accende o si spegne in Impostazioni › Aggiunte; preparano disegni, modelli o immagini e non creano file NC.
 - **Aggiornamenti**: controllo automatico ogni 30 minuti, novità della versione, scaricamento con avanzamento, installazione e riavvio dal programma.
 
 Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libero e le lavorazioni libere a 3 e 4 assi.
@@ -530,13 +536,9 @@ Il [manuale](docs/MANUALE.md) descrive schermate, regolazioni e funzionamento de
 
 ## Schermate
 
-| Schermata | Immagine |
-|---|---|
-| ![Schermata 01 di ADL CAM](images/screenshots/01.png) | ![Schermata 02 di ADL CAM](images/screenshots/02.png) |
-| ![Schermata 03 di ADL CAM](images/screenshots/03.png) | ![Schermata 04 di ADL CAM](images/screenshots/04.png) |
-| ![Schermata 05 di ADL CAM](images/screenshots/05.png) | ![Schermata 06 di ADL CAM](images/screenshots/06.png) |
-| ![Schermata 07 di ADL CAM](images/screenshots/07.png) | ![Schermata 08 di ADL CAM](images/screenshots/08.png) |
-| ![Schermata 09 di ADL CAM](images/screenshots/09.png) | ![Schermata 10 di ADL CAM](images/screenshots/10.png) |
+![Schermata 1](images/screenshots/01.png)
+
+![Schermata 2](images/screenshots/02.png)
 
 ## Librerie e licenze
 

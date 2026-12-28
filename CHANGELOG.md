@@ -2,6 +2,15 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.48 · 28/12/2026
+
+- Nuovo menu «Aggiunte» nella barra degli strumenti: raccoglie strumenti in più che preparano disegni, modelli o immagini. Ogni aggiunta si accende o si spegne in Impostazioni del programma (⚙) › Aggiunte.
+- Aggiunta «Ingranaggi»: disegna una ruota dentata a evolvente, o una coppia già ingranata, da modulo, numero di denti, angolo di pressione, gioco e foro. Mostra diametro primitivo, esterno e di fondo, interasse e rapporto, e avvisa se i denti sono sottotagliati o se il vano è più stretto della fresa.
+- Aggiunta «Puzzle»: disegna un puzzle con il numero di tessere e la forma degli incastri scelti, col bordo esterno. Dice la fresa più grossa che passa nel collo degli incastri; «Cambia disegno» crea una variante nuova.
+- Aggiunta «Immagine da frase»: scrivi cosa vuoi e ChatGPT o Grok disegnano l'immagine, con la chiave già salvata nell'assistente AI. Stili: linee per vettorizzare, sagoma piena, rilievo in grigi o libero. L'immagine si apre nel progetto come una foto, pronta per Vettorizza, Rilievo da immagine o Laser immagine. Il servizio si chiama solo col pulsante «Disegna» e fa pagare ogni immagine.
+- Aggiunta «Modello 3D da frase o da foto»: il servizio Meshy crea un modello 3D da una frase o da un'immagine del progetto e il file STL si apre come un modello, pronto per le lavorazioni 3D. Serve una chiave di Meshy con piano a pagamento, salvata cifrata sul computer; parte spenta e si accende in Impostazioni › Aggiunte.
+- Le aggiunte non creano file NC e non mandano niente alla macchina: i disegni e i modelli si lavorano con le lavorazioni di sempre.
+
 ## Versione 0.4.47 · 27/12/2026
 
 - Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.
