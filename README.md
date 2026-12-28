@@ -6,7 +6,7 @@ ADL CAM è un programma CAM per Windows destinato a chi prepara pezzi, bassorili
 
 È utile quando un disegno o un modello deve diventare una sequenza di lavorazioni: le librerie evitano di ricopiare ogni volta i valori di taglio, le procedure guidate accompagnano nella preparazione e l'anteprima permette di esaminare i percorsi prima di esportarli. Il risultato è un file NC da aprire nel controller; il progetto `.adlcam` conserva invece le impostazioni del lavoro.
 
-**Versione 0.4.48 · In sviluppo · Solo A Pagamento**
+**Versione 0.4.49 · In sviluppo · Solo A Pagamento**
 
 Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'eseguibile e del progetto sorgente è `ADL_Z1_CAM`.
 
@@ -15,14 +15,17 @@ Interfaccia in italiano, inglese, tedesco, francese e spagnolo. Il nome dell'ese
 Makera, Z1 e Carvera sono marchi dei rispettivi proprietari. ADL CAM è un prodotto indipendente di Alberto DevLabs.
 
 <!-- novita:inizio -->
-## Novità della versione 0.4.48 · 28/12/2026
+## Novità della versione 0.4.49 · 28/12/2026
 
-- Nuovo menu «Aggiunte» nella barra degli strumenti: raccoglie strumenti in più che preparano disegni, modelli o immagini. Ogni aggiunta si accende o si spegne in Impostazioni del programma (⚙) › Aggiunte.
-- Aggiunta «Ingranaggi»: disegna una ruota dentata a evolvente, o una coppia già ingranata, da modulo, numero di denti, angolo di pressione, gioco e foro. Mostra diametro primitivo, esterno e di fondo, interasse e rapporto, e avvisa se i denti sono sottotagliati o se il vano è più stretto della fresa.
-- Aggiunta «Puzzle»: disegna un puzzle con il numero di tessere e la forma degli incastri scelti, col bordo esterno. Dice la fresa più grossa che passa nel collo degli incastri; «Cambia disegno» crea una variante nuova.
-- Aggiunta «Immagine da frase»: scrivi cosa vuoi e ChatGPT o Grok disegnano l'immagine, con la chiave già salvata nell'assistente AI. Stili: linee per vettorizzare, sagoma piena, rilievo in grigi o libero. L'immagine si apre nel progetto come una foto, pronta per Vettorizza, Rilievo da immagine o Laser immagine. Il servizio si chiama solo col pulsante «Disegna» e fa pagare ogni immagine.
-- Aggiunta «Modello 3D da frase o da foto»: il servizio Meshy crea un modello 3D da una frase o da un'immagine del progetto e il file STL si apre come un modello, pronto per le lavorazioni 3D. Serve una chiave di Meshy con piano a pagamento, salvata cifrata sul computer; parte spenta e si accende in Impostazioni › Aggiunte.
-- Le aggiunte non creano file NC e non mandano niente alla macchina: i disegni e i modelli si lavorano con le lavorazioni di sempre.
+- Rilievo da foto con l'AI: nella finestra «Rilievo da immagine» il nuovo interruttore «Stima la profondità della foto con l'AI» capisce cosa è vicino e cosa è lontano (un volto, un animale, un oggetto) e lo rende in rilievo. La rete Depth Anything V2 Small è installata col programma e calcola sul processore, senza internet e senza Python; anche «Prepara immagine» › Mappa di profondità la usa direttamente.
+- Aggiunta «Modello 3D da frase o da foto»: tre servizi online, Meshy, Tripo e Rodin, ognuno con la sua chiave e un piano a pagamento; con Rodin si sceglie anche il livello di dettaglio. Il servizio si chiama solo quando si preme «Crea».
+- Le aggiunte sono sempre disponibili nel menu «Aggiunte»: in Impostazioni non ci sono più le caselle per accenderle.
+- Finestre rifatte con un'immagine, una frase che spiega a cosa servono e i passi da seguire: Ingranaggi, Puzzle, Immagine da frase, Testi avanzati, Codici e serie, Fogli, Aggiorna da file, Foto per posizionare, Comandi da riga, Progetti pronti, Disponi pezzi e PCB › Nuova scheda.
+- PCB › Nuova scheda: la scelta del riferimento per girare la scheda (spine nei fori, staffa ad angolo, secondo zero nell'angolo opposto) si vede con immagini 3D; le spiegazioni lunghe compaiono passando sopra le voci.
+- Libreria frese: nuovo pulsante «Dalla scatola…». Scrivi quello che c'è sulla scatoletta (marca, codice, tipo, diametro o angolo, gambo, lunghezza di taglio): il programma trova la scheda giusta nella libreria oppure ne prepara una nuova partendo dalla fresa più simile.
+- Macro: tre nuove macro (testi, svuota forme chiuse, sgrossa grande e ripassa piccolo) e ogni macro ha la sua immagine.
+- Impostazioni del programma più larghe: il riquadro dell'assistente AI mostra quali servizi sono pronti e i tre passi per collegarne uno.
+- Materiali: 21 immagini nuove per barre tonde, blocchi e piastre.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -402,7 +405,9 @@ Nel totale non sono contate le altre cose in più per le schede e quelle per for
 - **Libreria in una cartella condivisa** (OneDrive, Google Drive, Dropbox): frese, materiali e «Le mie frese» uguali su più computer; se due computer la cambiano insieme il programma lo dice e chiede quale tenere.
 - **Profilo Makera Z1 / Z1 Pro** con i limiti dichiarati dalla macchina; i limiti manuali più restrittivi restano.
 - **Interfaccia** in cinque lingue (italiano, inglese, tedesco, francese, spagnolo), sei stili di colore (Petrolio, Chiaro, Scuro, Schiarito, Artico, Mocha), guida integrata.
-- **Menu «Aggiunte»**: Ingranaggi (ruote dentate a evolvente, anche in coppia), Puzzle (tessere con incastri e bordo), Immagine da frase (ChatGPT o Grok disegnano l'immagine da una frase) e Modello 3D da frase o da foto (servizio Meshy, a pagamento, parte spento). Ogni aggiunta si accende o si spegne in Impostazioni › Aggiunte; preparano disegni, modelli o immagini e non creano file NC.
+- **Menu «Aggiunte»**: Ingranaggi (ruote dentate a evolvente, anche in coppia), Puzzle (tessere con incastri e bordo), Immagine da frase (ChatGPT o Grok disegnano l'immagine da una frase) e Modello 3D da frase o da foto (Meshy, Tripo e Rodin, servizi online con la propria chiave e un piano a pagamento; con Rodin si sceglie anche il livello di dettaglio). Le aggiunte sono sempre nel menu; preparano disegni, modelli o immagini e non creano file NC.
+- **Rilievo da foto con l'AI**: nella finestra «Rilievo da immagine» l'interruttore «Stima la profondità della foto con l'AI» usa la rete Depth Anything V2 Small installata col programma (licenza Apache-2.0), sul processore e senza internet.
+- **Libreria frese «Dalla scatola…»**: si scrive quello che c'è sulla scatoletta della fresa e il programma trova la scheda giusta o ne prepara una nuova dalla più simile.
 - **Aggiornamenti**: controllo automatico ogni 30 minuti, novità della versione, scaricamento con avanzamento, installazione e riavvio dal programma.
 
 Ancora con il motore precedente, in attesa della riscrittura: il Rilievo 3D libero e le lavorazioni libere a 3 e 4 assi.
@@ -539,6 +544,8 @@ Il [manuale](docs/MANUALE.md) descrive schermate, regolazioni e funzionamento de
 ![Schermata 1](images/screenshots/01.png)
 
 ![Schermata 2](images/screenshots/02.png)
+
+![Schermata 3](images/screenshots/03.png)
 
 ## Librerie e licenze
 
