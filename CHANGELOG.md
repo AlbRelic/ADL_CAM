@@ -2,6 +2,10 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.4.50 · 28/12/2026
+
+- Libreria dei materiali: la colonna del grezzo è più compatta (immagine più bassa, misure su due colonne). Con Parallelepipedo, Tondo e Lastra la finestra resta uguale, senza barra di scorrimento e senza salti quando si cambia forma.
+
 ## Versione 0.4.49 · 28/12/2026
 
 - Rilievo da foto con l'AI: nella finestra «Rilievo da immagine» il nuovo interruttore «Stima la profondità della foto con l'AI» capisce cosa è vicino e cosa è lontano (un volto, un animale, un oggetto) e lo rende in rilievo. La rete Depth Anything V2 Small è installata col programma e calcola sul processore, senza internet e senza Python; anche «Prepara immagine» › Mappa di profondità la usa direttamente.
